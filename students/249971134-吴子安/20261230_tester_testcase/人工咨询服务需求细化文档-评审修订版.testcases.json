@@ -30,11 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:00",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "bf177d2a3680eb026e02e0272b1f8efb"
     },
     {
       "id": "TC-RV-002",
@@ -57,11 +60,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:01",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "11ae810877e2ec6fe5e871e0ffb5c6a4"
     },
     {
       "id": "TC-RV-003",
@@ -84,11 +90,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:02",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "edb250c7183b1cee9b2b75f104086766"
     },
     {
       "id": "TC-RV-004",
@@ -112,11 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:03",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ac2071e1d8a629374b8b147196cd21f1"
     },
     {
       "id": "TC-RV-005",
@@ -139,11 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:04",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "14f648c1cf229be72aeb5f8a0c97dd81"
     },
     {
       "id": "TC-RV-006",
@@ -166,11 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:05",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ed8b8a67e447e91837b4af308a34eef6"
     },
     {
       "id": "TC-RV-007",
@@ -193,11 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:06",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "2c33e62493e3c6cd248e55267198c1c7"
     },
     {
       "id": "TC-RV-008",
@@ -221,11 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:07",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c6093f5eaa30c50ad414db5295d9f0df"
     },
     {
       "id": "TC-RV-009",
@@ -248,11 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:08",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "26baf70242f652346f651a8b04f5eb40"
     },
     {
       "id": "TC-RV-010",
@@ -275,11 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:09",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d688e8bfae3d51f0018320cc49fb4367"
     },
     {
       "id": "TC-RV-011",
@@ -302,11 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:10",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "42c61c592f271a3f2fd643f1e4389477"
     },
     {
       "id": "TC-RV-012",
@@ -330,11 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:11",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "7a52960eabf57fc41a04d78343c2e672"
     },
     {
       "id": "TC-RV-013",
@@ -357,11 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:12",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "a8a808e432dccc2bcb929a1738ef8def"
     },
     {
       "id": "TC-RV-014",
@@ -384,11 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:13",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f395ff98e15743f32d84cde410a4b496"
     },
     {
       "id": "TC-RV-015",
@@ -410,11 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:14",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "1051e9201bfdb91179808dd738355268"
     },
     {
       "id": "TC-RV-016",
@@ -438,11 +483,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:15",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "89c2296fea9fc7108e74f55345bce1e9"
     },
     {
       "id": "TC-RV-017",
@@ -465,11 +513,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:16",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d27967018c256561fc52e3593692c7a4"
     },
     {
       "id": "TC-RV-018",
@@ -492,11 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:17",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "7a95ff203cfeab2f550735df01f65b89"
     },
     {
       "id": "TC-RV-019",
@@ -520,11 +574,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-CS-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:18",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "8891a556d38ac3ab631fc59c1ba233d8"
     },
     {
       "id": "TC-RV-020",
@@ -548,11 +605,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-CS-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:19",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "661fcd6fae1bfa4bb97854250880d315"
     },
     {
       "id": "TC-RV-021",
@@ -576,11 +636,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-CS-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:20",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "7f107f51128a98317756e18e8a8f719f"
     },
     {
       "id": "TC-RV-022",
@@ -604,11 +667,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-CS-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:21",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "fe34826d0d232aa8a278623c6eb04d64"
     },
     {
       "id": "TC-RV-023",
@@ -632,11 +698,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-CS-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:22",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "eb438991b0e348fcddc98a0874e4049e"
     },
     {
       "id": "TC-RV-024",
@@ -660,11 +729,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-CS-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:23",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b4adbf701b35661373f278d987cb24b7"
     },
     {
       "id": "TC-RV-025",
@@ -688,11 +760,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-CS-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:24",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ac99f749b66ccd7d3da653b3cd1e78b1"
     },
     {
       "id": "TC-RV-026",
@@ -716,11 +791,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-CS-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:25",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "cf8b8f2d19c48925944b35cff07788c7"
     },
     {
       "id": "TC-RV-027",
@@ -744,11 +822,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-CS-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:26",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c84097742621b780bb2a83e75b2df21b"
     },
     {
       "id": "TC-RV-028",
@@ -771,11 +852,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:27",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "7a70149c4ceb665e73e5e66620c83f91"
     },
     {
       "id": "TC-RV-029",
@@ -798,11 +882,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:28",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d0c890794dac7e131c065b31647e2431"
     },
     {
       "id": "TC-RV-030",
@@ -825,11 +912,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:29",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "2f4615e325a2b6469fc027b01ea81d95"
     },
     {
       "id": "TC-RV-031",
@@ -852,11 +942,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:30",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "a1291536868264bc1eaa4c93ac5cf377"
     },
     {
       "id": "TC-RV-032",
@@ -879,11 +972,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:31",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "0c24b0b449c33f52f790f9c0e6f4f1a2"
     },
     {
       "id": "TC-RV-033",
@@ -906,11 +1002,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:32",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "df474061ef4cb94df2244cbdbdd2f206"
     },
     {
       "id": "TC-RV-034",
@@ -932,11 +1031,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:33",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "58c4c926c4dae48945b1853fa3132b61"
     },
     {
       "id": "TC-RV-035",
@@ -958,11 +1060,14 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:34",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "bb0b313f21699ff9874d31911825585d"
     },
     {
       "id": "TC-RV-036",
@@ -983,11 +1088,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:35",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c072f9406eadc9a16bc813314975005e"
     },
     {
       "id": "TC-RV-037",
@@ -1008,11 +1116,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:36",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "8d483efb3df4f6d25ff9deb07952d49a"
     },
     {
       "id": "TC-RV-038",
@@ -1033,11 +1144,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:37",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b0230fbbdb8247447364886bcda373af"
     },
     {
       "id": "TC-RV-039",
@@ -1057,11 +1171,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:38",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "195a6274d5f91100fedd5ae446098ee1"
     },
     {
       "id": "TC-RV-040",
@@ -1081,11 +1198,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:39",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "db17dd19e0f221e41440443650bb10ab"
     },
     {
       "id": "TC-RV-041",
@@ -1105,11 +1225,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:40",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "0e827799ecd04d958c0205efab09020b"
     },
     {
       "id": "TC-RV-042",
@@ -1129,11 +1252,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:41",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "7ebdd7e2ac71d50a5b2386c1a6d8cb92"
     },
     {
       "id": "TC-RV-043",
@@ -1153,11 +1279,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:42",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b023fe1f144edc9bd7c126db23771dd6"
     },
     {
       "id": "TC-RV-044",
@@ -1177,11 +1306,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CS-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:43",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "95543f86badd113e23000d2bbb107bd3"
     },
     {
       "id": "TC-RV-045",
@@ -1201,11 +1333,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CS-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:44",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f82fd1b245a5716fff2fc930543b5a4d"
     },
     {
       "id": "TC-RV-046",
@@ -1225,11 +1360,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CS-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:45",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "3c4b7d5c99889e39fedcd67de011ca8c"
     },
     {
       "id": "TC-RV-047",
@@ -1249,11 +1387,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CS-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:46",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d829853b19e4c99fa462374717decc90"
     },
     {
       "id": "TC-RV-048",
@@ -1273,11 +1414,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CS-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:47",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "030d5b3a3e06033b494181c087c39a46"
     },
     {
       "id": "TC-RV-049",
@@ -1297,11 +1441,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CS-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:48",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "eb18c21102f3815fe5c4fcda9bc58226"
     },
     {
       "id": "TC-RV-050",
@@ -1321,11 +1468,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CS-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:49",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "e074d417867f48f466bf27553e9de2d1"
     },
     {
       "id": "TC-RV-051",
@@ -1345,11 +1495,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CS-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:50",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "4e0ef149f1b4353ae8248035e3cc7ac3"
     },
     {
       "id": "TC-RV-052",
@@ -1369,11 +1522,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CS-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:51",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ea71d35c116a574b94396f8502be4f66"
     },
     {
       "id": "TC-RV-053",
@@ -1393,11 +1549,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CS-10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:52",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "6a153aee0585a60b59af0ed719e78e36"
     },
     {
       "id": "TC-RV-054",
@@ -1418,11 +1577,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:53",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "122c94ade729a1314ee6b4bcd598ae45"
     },
     {
       "id": "TC-RV-055",
@@ -1443,11 +1605,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:54",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "34cd013e391cd92a9d3549a47f189ace"
     },
     {
       "id": "TC-RV-056",
@@ -1468,11 +1633,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:55",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "e241781523756348af890b55b9ef66b1"
     },
     {
       "id": "TC-RV-057",
@@ -1493,11 +1661,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:56",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "cdefc481cdad8283ca47305ab1a64f31"
     },
     {
       "id": "TC-RV-058",
@@ -1518,11 +1689,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:57",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "71416d6784175d9099d427dc58c9d36c"
     },
     {
       "id": "TC-RV-059",
@@ -1543,11 +1717,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CS-10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:58",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "1bc5b3fa41baae8c62f7598871aa9d3e"
     },
     {
       "id": "TC-RV-060",
@@ -1568,11 +1745,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CS-11",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:56:59",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "75b13828fc04a37b306a4dc402d691e9"
     },
     {
       "id": "TC-RV-061",
@@ -1593,11 +1773,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CS-12",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「人工咨询服务」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:57:00",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "afacd6b18713ea087d2ddaa5dcbf828e"
     }
   ],
   "qualityGate": [
