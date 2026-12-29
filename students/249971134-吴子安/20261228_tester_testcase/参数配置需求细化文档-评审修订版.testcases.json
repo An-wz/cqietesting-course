@@ -30,10 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:07",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "260cc2abc8857d0b6c16c76a32f28912",
       "bugId": ""
     },
     {
@@ -57,10 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:08",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ed4dadd4bfdd9016ac8ecbb2f00ce4b9",
       "bugId": ""
     },
     {
@@ -84,10 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:09",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "e965303bc0a16f4e549d83b49e2c4cfd",
       "bugId": ""
     },
     {
@@ -112,10 +121,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:10",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ac15eafbb12b17a7d24fb363b3c4b01a",
       "bugId": ""
     },
     {
@@ -139,10 +151,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:11",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "73c6f207481368a0f1f3b4043d2dd5d3",
       "bugId": ""
     },
     {
@@ -166,10 +181,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:12",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f23eab7adca87939cc8f2af3fc20c927",
       "bugId": ""
     },
     {
@@ -193,10 +211,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:13",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "6aca58769cf0cbbcdcb94d3943099122",
       "bugId": ""
     },
     {
@@ -221,10 +242,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:14",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b76d8cc5f36e926b12ab98566a2e39d9",
       "bugId": ""
     },
     {
@@ -248,10 +272,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:15",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f4df84ca9e90233f3ce1c7949e7948ca",
       "bugId": ""
     },
     {
@@ -275,10 +302,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:16",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "fbb8d42b966f5a97032118b7d521859c",
       "bugId": ""
     },
     {
@@ -302,10 +332,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:17",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f08bc5eed6d3def48709163c5a40eac8",
       "bugId": ""
     },
     {
@@ -330,10 +363,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:18",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d67bb3a4fb2d4bf0c9915fe905aeeaf9",
       "bugId": ""
     },
     {
@@ -357,10 +393,13 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:19",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "1c0b0438830f523bf2f0ffc3353d5287",
       "bugId": ""
     },
     {
@@ -384,10 +423,13 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:20",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "91a1f1ab3578be3924b07712d7d1767b",
       "bugId": ""
     },
     {
@@ -410,10 +452,13 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:21",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "2215a6c10ccf57c4ee02584db577c889",
       "bugId": ""
     },
     {
@@ -438,10 +483,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:22",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "886d2533b0fb9097a73ac3433f614937",
       "bugId": ""
     },
     {
@@ -465,10 +513,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:23",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "e425b47c8725bb92321268c8bfe4fae3",
       "bugId": ""
     },
     {
@@ -492,10 +543,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:24",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "0b4f34e32f9a6377c0c7d3790ede5979",
       "bugId": ""
     },
     {
@@ -520,10 +574,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PARAM-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:25",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "590d6b090683b3dbdd4aad2b941f7633",
       "bugId": ""
     },
     {
@@ -548,10 +605,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PARAM-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:26",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "26215ee2d99ac92b369cafaa9fedae24",
       "bugId": ""
     },
     {
@@ -575,10 +635,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "FR-PARAM-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:27",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c18e1b7ec423a483f96aa23f604bc826",
       "bugId": ""
     },
     {
@@ -602,10 +665,13 @@
         "列表条数不变"
       ],
       "trace": "FR-PARAM-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:28",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "71cc2251f20d5d6010a4e710dd25eb81",
       "bugId": ""
     },
     {
@@ -629,10 +695,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "FR-PARAM-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:29",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f4d245cdf3545fc91c9ebf790bdeef79",
       "bugId": ""
     },
     {
@@ -657,10 +726,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PARAM-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:30",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "49c0a61dc6b4e7160edaf83316ef0a77",
       "bugId": ""
     },
     {
@@ -684,10 +756,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "FR-PARAM-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:31",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "4d9a6c858b7eed1ae350415b26e1a1ed",
       "bugId": ""
     },
     {
@@ -711,10 +786,13 @@
         "列表条数不变"
       ],
       "trace": "FR-PARAM-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:32",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "69f16e6c15a5661e9764962a6a268af3",
       "bugId": ""
     },
     {
@@ -738,10 +816,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "FR-PARAM-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:33",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "9af5079efd360250ea5ce3268377d09d",
       "bugId": ""
     },
     {
@@ -765,10 +846,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "FR-PARAM-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:34",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "5f3d81b0b181d7c5df00ab21c003a387",
       "bugId": ""
     },
     {
@@ -792,10 +876,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "FR-PARAM-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:35",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "60f4a8321e6a03df9e095b33346bb6ec",
       "bugId": ""
     },
     {
@@ -820,10 +907,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PARAM-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:36",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "37250f152dbc11cad43921280d145681",
       "bugId": ""
     },
     {
@@ -848,10 +938,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PARAM-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:37",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "32f99417c4837a45f650fa4e39783532",
       "bugId": ""
     },
     {
@@ -875,10 +968,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "FR-PARAM-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:38",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "508496db5f163fd42107383d5021fcd6",
       "bugId": ""
     },
     {
@@ -902,10 +998,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-PARAM-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:39",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "41a4dbc96d8f6edc550cb43432b48ca1",
       "bugId": ""
     },
     {
@@ -930,10 +1029,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PARAM-06",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:40",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "64ba4dd73c3f3abfffe7157a81aafa4d",
       "bugId": ""
     },
     {
@@ -957,10 +1059,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:41",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ffe7b055d0b27119920bdd6d63491c23",
       "bugId": ""
     },
     {
@@ -984,10 +1089,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:42",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f8dba28d490f7eba9d8f2f627a0d5627",
       "bugId": ""
     },
     {
@@ -1011,10 +1119,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:43",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "e17368624344afd0c157b4030ab514b4",
       "bugId": ""
     },
     {
@@ -1038,10 +1149,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:44",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f0f06e4e392d14df56448913bff4a0e7",
       "bugId": ""
     },
     {
@@ -1065,10 +1179,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:45",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c0c981362b43e8aee4af5a298b6d6918",
       "bugId": ""
     },
     {
@@ -1092,10 +1209,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:46",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d1101a0ac3f7c9b0285ca3be627d3d16",
       "bugId": ""
     },
     {
@@ -1118,10 +1238,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:47",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b1f82b889e2a928321e05d5967be3701",
       "bugId": ""
     },
     {
@@ -1144,10 +1267,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:48",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "2608d531737b7347c4bc3f505fefdc64",
       "bugId": ""
     },
     {
@@ -1169,10 +1295,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:49",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d4d8312435a13c16060ebb4c61b8acfa",
       "bugId": ""
     },
     {
@@ -1194,10 +1323,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:50",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d28a145476d71c996f40cf3de85e9059",
       "bugId": ""
     },
     {
@@ -1219,10 +1351,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:51",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f477ea180cf73c193c44b8ebcde46b3c",
       "bugId": ""
     },
     {
@@ -1243,10 +1378,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:52",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b678e64922b2deabd019cf7e1565e54c",
       "bugId": ""
     },
     {
@@ -1267,10 +1405,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:53",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "fe9d37100f95f6e133403e8664edfd35",
       "bugId": ""
     },
     {
@@ -1291,10 +1432,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:54",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "06d265d6cabb9b226ea0c035d2292fcb",
       "bugId": ""
     },
     {
@@ -1315,10 +1459,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:55",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "de028bee2f195d4982129094706b4799",
       "bugId": ""
     },
     {
@@ -1339,10 +1486,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:56",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "76f69ea16181a9e91907b1156865b774",
       "bugId": ""
     },
     {
@@ -1363,10 +1513,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PARAM-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:57",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ebe9d34f0792ab30e303a40a071cc40d",
       "bugId": ""
     },
     {
@@ -1387,10 +1540,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PARAM-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:58",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "14c707c6cf69d0449a79cbf5731e10d5",
       "bugId": ""
     },
     {
@@ -1411,10 +1567,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PARAM-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:41:59",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "fdc40dbc90a2f7563e820e58c0c291a8",
       "bugId": ""
     },
     {
@@ -1435,10 +1594,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PARAM-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:00",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "e499d9571589445ad49c6981d408baf7",
       "bugId": ""
     },
     {
@@ -1459,10 +1621,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PARAM-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:01",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "a7fe3807bacf934f473a9ff556267487",
       "bugId": ""
     },
     {
@@ -1483,10 +1648,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PARAM-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:02",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b333f2aa309788e6275f1eb58905fbea",
       "bugId": ""
     },
     {
@@ -1507,10 +1675,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PARAM-07",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:03",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "9dfdac0f54a1de652c4cf1b881db0844",
       "bugId": ""
     },
     {
@@ -1532,10 +1703,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:04",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "0622643a63d885e860e5d34746e50069",
       "bugId": ""
     },
     {
@@ -1557,10 +1731,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:05",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f6ea9268df6421b43fedb99572758086",
       "bugId": ""
     },
     {
@@ -1582,10 +1759,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:06",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "32bcc9619e91382a9b608c01f19078fb",
       "bugId": ""
     },
     {
@@ -1607,10 +1787,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:07",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "77e63659cc98b242ba37218a92655e65",
       "bugId": ""
     },
     {
@@ -1632,10 +1815,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:08",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "dbc2d99f0060330dd907c703249c6771",
       "bugId": ""
     },
     {
@@ -1657,10 +1843,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PARAM-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:09",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "705d52cf619d5fb7858093ff59d21194",
       "bugId": ""
     },
     {
@@ -1682,10 +1871,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PARAM-08",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:10",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "fe630b6611f5efed9cc39a0299b14ed8",
       "bugId": ""
     },
     {
@@ -1707,10 +1899,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PARAM-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:11",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "0046ca22303e4c7f487f3ee17eb53dc0",
       "bugId": ""
     },
     {
@@ -1732,10 +1927,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PARAM-10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "造口手术后台管理系统未提供「参数配置」菜单及页面入口，功能未实现",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:42:12",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "996a8c26813c7d175c3442080fb32166",
       "bugId": ""
     }
   ],

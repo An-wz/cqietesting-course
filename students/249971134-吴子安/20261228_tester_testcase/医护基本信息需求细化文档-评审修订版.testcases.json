@@ -30,10 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:40",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "71c0793719eaed61a56c5743980532e8",
       "bugId": ""
     },
     {
@@ -57,10 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:41",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f688e650e83806310460870abd061e89",
       "bugId": ""
     },
     {
@@ -84,10 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:42",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ecb687202fcf1d218726b8614e54a41f",
       "bugId": ""
     },
     {
@@ -112,10 +121,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:43",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "3fbcedbba19aec4e8d110477ad353220",
       "bugId": ""
     },
     {
@@ -139,10 +151,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:44",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "7b8dddfb568cac15c1ede62687f0cf27",
       "bugId": ""
     },
     {
@@ -166,10 +181,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:45",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "03464385a34b48251818d2bc8c9a61c6",
       "bugId": ""
     },
     {
@@ -193,10 +211,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:46",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "3bee9c9f074a5e2719a2ba2770f8a796",
       "bugId": ""
     },
     {
@@ -221,10 +242,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:47",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "0b656b3cd1dc286a861c252894bb5792",
       "bugId": ""
     },
     {
@@ -248,10 +272,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:48",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b27b740c6f6dd4a8cd6fcfaa85a5122a",
       "bugId": ""
     },
     {
@@ -275,10 +302,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:49",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "e53abf4ce1f15409ca508767c17af373",
       "bugId": ""
     },
     {
@@ -302,10 +332,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:50",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "62ebb393c69da991ad965af97ef40a21",
       "bugId": ""
     },
     {
@@ -330,10 +363,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:51",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d9df319b6ff6551c3e9490ed7e1b5fbb",
       "bugId": ""
     },
     {
@@ -357,10 +393,13 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:52",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d43f3393f0c8b5fd5080a60765d7142e",
       "bugId": ""
     },
     {
@@ -384,10 +423,13 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:53",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "cc607158f17f0548f7541e5b01bca891",
       "bugId": ""
     },
     {
@@ -410,10 +452,13 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:54",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "45f53122c2782c209b77b2b286fd0e96",
       "bugId": ""
     },
     {
@@ -438,10 +483,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:55",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "53f6fa01ebbe4513a61684a4753a7669",
       "bugId": ""
     },
     {
@@ -465,10 +513,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:56",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "93f7eebd463b7eaa09de70f04aa07543",
       "bugId": ""
     },
     {
@@ -492,10 +543,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:57",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "fd835612d99620a2ebc188d5dbd13724",
       "bugId": ""
     },
     {
@@ -520,10 +574,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-EMP-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:58",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "5ef302d548d9999ead52f1fc6ffe7d63",
       "bugId": ""
     },
     {
@@ -547,10 +604,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "FR-EMP-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:44:59",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c7b52eb99655613067d94a01ad244cb3",
       "bugId": ""
     },
     {
@@ -574,10 +634,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-EMP-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:00",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "9124a2901b99e8faa2056fa25022614f",
       "bugId": ""
     },
     {
@@ -601,10 +664,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "FR-EMP-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:01",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "42067d1e6fff2da4ed299f0141ce2039",
       "bugId": ""
     },
     {
@@ -628,10 +694,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "FR-EMP-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:02",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f70a0b328218a5fd9010e3040d24469b",
       "bugId": ""
     },
     {
@@ -656,10 +725,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-EMP-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:03",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ed26fb66020dca3fe08bcdfe867264ac",
       "bugId": ""
     },
     {
@@ -683,10 +755,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "FR-EMP-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:04",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "22e06fa0abe75953f2a253ea1003a8be",
       "bugId": ""
     },
     {
@@ -710,10 +785,13 @@
         "列表条数不变"
       ],
       "trace": "FR-EMP-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:05",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "346d3381e28df06cf86a693a3a9170a4",
       "bugId": ""
     },
     {
@@ -737,10 +815,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "FR-EMP-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:06",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "933078701df71be7951bcfd76ef1a102",
       "bugId": ""
     },
     {
@@ -764,10 +845,13 @@
         "账号与档案归属关系正确"
       ],
       "trace": "FR-EMP-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:07",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f4fe3844ed4c8daca66630cb81efdd0a",
       "bugId": ""
     },
     {
@@ -792,10 +876,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-EMP-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:08",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b68b05ebdd49b49bbdb18837ee73f44b",
       "bugId": ""
     },
     {
@@ -819,10 +906,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "FR-EMP-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:09",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "5ae0fb8a44da1d0fc994df3e5314afde",
       "bugId": ""
     },
     {
@@ -846,10 +936,13 @@
         "列表条数不变"
       ],
       "trace": "FR-EMP-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:10",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "3cb176d5b476e9873289d74fc299b4d1",
       "bugId": ""
     },
     {
@@ -873,10 +966,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "FR-EMP-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:11",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "951b95f16eed91e4d81f6e1c69e95344",
       "bugId": ""
     },
     {
@@ -901,10 +997,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-EMP-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:12",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "80c0a5ad8309bcdd8fb8ebe04a4af6c4",
       "bugId": ""
     },
     {
@@ -928,10 +1027,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "FR-EMP-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:13",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c18f47717ceaa27027f2f9e8f458ca16",
       "bugId": ""
     },
     {
@@ -955,10 +1057,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "FR-EMP-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:14",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "367237652caa08316dd3fce3b80028d7",
       "bugId": ""
     },
     {
@@ -983,10 +1088,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-EMP-06",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:15",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "57e05b213767178a34db759937626bdc",
       "bugId": ""
     },
     {
@@ -1010,10 +1118,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:16",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "dc5a562c2ad332866febeaf40d1bde6c",
       "bugId": ""
     },
     {
@@ -1037,10 +1148,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:17",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "6c080af442373df54a09da1c42f0c04c",
       "bugId": ""
     },
     {
@@ -1064,10 +1178,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:18",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "3fba312a6f3d1d1d18adad58224a784c",
       "bugId": ""
     },
     {
@@ -1091,10 +1208,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:19",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "a03ba93fae9cfc9fd564a2460d83877a",
       "bugId": ""
     },
     {
@@ -1118,10 +1238,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:20",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b432882bfd0c0f28d5435de02bd85a3c",
       "bugId": ""
     },
     {
@@ -1145,10 +1268,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:21",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "2b50d12d134cc2bd456b4913d01ef82e",
       "bugId": ""
     },
     {
@@ -1171,10 +1297,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:22",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "410254219432990b299074e09f0faa4d",
       "bugId": ""
     },
     {
@@ -1197,10 +1326,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:23",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "cf87132c2bbf15d0cd6e9038b9bed2d4",
       "bugId": ""
     },
     {
@@ -1222,10 +1354,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:24",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "0042fd3dc90921dd7119f7489bc9746f",
       "bugId": ""
     },
     {
@@ -1247,10 +1382,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:25",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "591fdcbab8f04432f2df44e7a4752e47",
       "bugId": ""
     },
     {
@@ -1272,10 +1410,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:26",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "5330303488f9ed89af1e6b54ccb8135a",
       "bugId": ""
     },
     {
@@ -1296,10 +1437,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:27",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c9c70e81cf3d9a029a58a2ea86e22b35",
       "bugId": ""
     },
     {
@@ -1320,10 +1464,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:28",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "78c95ac43cd1e42888d8f147521dcb86",
       "bugId": ""
     },
     {
@@ -1344,10 +1491,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:29",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "a8ee80a0d11c5ad1362df5c0ee72dd74",
       "bugId": ""
     },
     {
@@ -1368,10 +1518,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:30",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c26c26d98c847aca28ff6f93dd1c2ec9",
       "bugId": ""
     },
     {
@@ -1392,10 +1545,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:31",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c32771c8eb0416a8707e8f3111755dc5",
       "bugId": ""
     },
     {
@@ -1416,10 +1572,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-EMP-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:32",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "e0163fa05742cc5bb3a598689b3b6dc9",
       "bugId": ""
     },
     {
@@ -1440,10 +1599,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-EMP-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:33",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "787d6878e5444f2ec8a4c75ac0a9a86e",
       "bugId": ""
     },
     {
@@ -1464,10 +1626,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-EMP-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:34",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ce13f32067af20b2424273d29b3a3397",
       "bugId": ""
     },
     {
@@ -1488,10 +1653,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-EMP-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:35",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "4d0ab6148a504f634ab9d5fdbbd8fadf",
       "bugId": ""
     },
     {
@@ -1512,10 +1680,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-EMP-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:36",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "aa395bead5e8d32329fecce1bb50972e",
       "bugId": ""
     },
     {
@@ -1536,10 +1707,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-EMP-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:37",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "1b00df850e86a6251516ebf5ca3f3506",
       "bugId": ""
     },
     {
@@ -1560,10 +1734,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-EMP-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:38",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c29767234bd09eaa98636511fefe3ce6",
       "bugId": ""
     },
     {
@@ -1584,10 +1761,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-EMP-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:39",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "a2ece43eba941d1ea2aaa19e7b014169",
       "bugId": ""
     },
     {
@@ -1609,10 +1789,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:40",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "a2f32022e699ed8d5355253fea9dfe78",
       "bugId": ""
     },
     {
@@ -1634,10 +1817,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:41",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b5951f7a0a43e68621e3b148325a3882",
       "bugId": ""
     },
     {
@@ -1659,10 +1845,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:42",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "79cdc4d4f69ec46c1f3591f43d3f45a2",
       "bugId": ""
     },
     {
@@ -1684,10 +1873,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:43",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "15dcff3285479aaa68062ebab8c33374",
       "bugId": ""
     },
     {
@@ -1709,10 +1901,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:44",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c2084dc9c9424f95c03535c8da0b08e2",
       "bugId": ""
     },
     {
@@ -1734,10 +1929,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-EMP-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:45",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f1d2c17b574278e3acdbe9f09754cc03",
       "bugId": ""
     },
     {
@@ -1759,10 +1957,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-EMP-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "护士管理列表显示暂无数据（/baseNurseInfo/page 返回 total=0、data=[]，数据库实际有7条护士档案），无法选择数据继续操作",
+      "executor": "吴子安",
+      "studentId": "249971134",
+      "executedAt": "2026-12-29 09:45:46",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "672a0d453b1678bf9bdc5fd99a40bd5f",
       "bugId": ""
     }
   ],
