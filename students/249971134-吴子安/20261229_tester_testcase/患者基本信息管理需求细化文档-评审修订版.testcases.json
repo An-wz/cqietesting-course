@@ -30,11 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:37",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "80663f820396f0803591efc9a723cd24"
     },
     {
       "id": "TC-RV-002",
@@ -57,11 +60,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:38",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "694510b620f53f80037b6a356f462e5a"
     },
     {
       "id": "TC-RV-003",
@@ -84,11 +90,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:39",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d42c8dcce4890f3f2f2bfa2adedd7524"
     },
     {
       "id": "TC-RV-004",
@@ -112,11 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:40",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "074d1449302f2c031431c16bc25b9649"
     },
     {
       "id": "TC-RV-005",
@@ -139,11 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:41",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "aab3f560978f5d81ed8b93f1d750adde"
     },
     {
       "id": "TC-RV-006",
@@ -166,11 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:42",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "2f14dd343d1a12a45e6f2eea19d5f340"
     },
     {
       "id": "TC-RV-007",
@@ -193,11 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:43",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "5cae5c2805f1e2523364236c118a900a"
     },
     {
       "id": "TC-RV-008",
@@ -221,11 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:44",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "76ff2c178d01d297eb9d84d7f5cbeff2"
     },
     {
       "id": "TC-RV-009",
@@ -248,11 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:45",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "75193ddafd61c75b9b546024b05d8985"
     },
     {
       "id": "TC-RV-010",
@@ -275,11 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:46",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c94b409cb4a4b0031e9b022512615ecc"
     },
     {
       "id": "TC-RV-011",
@@ -302,11 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:47",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "a2c632751f09e79315a82d3bca4b0136"
     },
     {
       "id": "TC-RV-012",
@@ -330,11 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:48",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b204b991078e2d5b06dd0d00589a6e92"
     },
     {
       "id": "TC-RV-013",
@@ -357,11 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:49",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "08812a6ec495bfff9c9b6b8681983b46"
     },
     {
       "id": "TC-RV-014",
@@ -384,11 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:50",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "6ce8a9cebdc695791d080c2cf57284cc"
     },
     {
       "id": "TC-RV-015",
@@ -410,11 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:51",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ee80a9f829a030e3034bca73d56ed1e6"
     },
     {
       "id": "TC-RV-016",
@@ -438,11 +483,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:52",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "1a31c2e3572d9e57d8f5b6b47fa1da86"
     },
     {
       "id": "TC-RV-017",
@@ -465,11 +513,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:53",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "34a9628bb3c40dded11e2042093079c0"
     },
     {
       "id": "TC-RV-018",
@@ -492,11 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:54",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "e5bcbdc5c49acbe4610b03eb70749e11"
     },
     {
       "id": "TC-RV-019",
@@ -520,11 +574,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PINFO-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:55",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "72d3afd59ffa4bfcd75bce7caf75145b"
     },
     {
       "id": "TC-RV-020",
@@ -547,11 +604,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "FR-PINFO-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:56",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f369fac0a98e6a0c286dc3c85c848cfb"
     },
     {
       "id": "TC-RV-021",
@@ -574,11 +634,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-PINFO-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:57",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "6bb21eb09db1387d68d2aca19fc23fa6"
     },
     {
       "id": "TC-RV-022",
@@ -602,11 +665,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PINFO-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:58",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "3be21ea8952dd882a26fd6f5e32abbcb"
     },
     {
       "id": "TC-RV-023",
@@ -629,11 +695,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "FR-PINFO-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:49:59",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "909b39227c09d99de44dc62b01b2c18a"
     },
     {
       "id": "TC-RV-024",
@@ -656,11 +725,14 @@
         "列表条数不变"
       ],
       "trace": "FR-PINFO-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:00",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "0e357d0405056a4459fb42941b54a7de"
     },
     {
       "id": "TC-RV-025",
@@ -683,11 +755,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "FR-PINFO-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:01",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c3c712ab00d62bc68438f34b136578ba"
     },
     {
       "id": "TC-RV-026",
@@ -711,11 +786,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PINFO-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:02",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "8662c5ae962881b8821707675a44d547"
     },
     {
       "id": "TC-RV-027",
@@ -738,11 +816,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "FR-PINFO-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:03",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c252440934459c7db1f3191b79f8de57"
     },
     {
       "id": "TC-RV-028",
@@ -765,11 +846,14 @@
         "列表条数不变"
       ],
       "trace": "FR-PINFO-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:04",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "30318c00e512afec18a5f6336430611c"
     },
     {
       "id": "TC-RV-029",
@@ -792,11 +876,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "FR-PINFO-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:05",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d95b054f22871e683dc12c3d0f01241c"
     },
     {
       "id": "TC-RV-030",
@@ -820,11 +907,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PINFO-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:06",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "1d2d0b7f1e0350f653551000342f76fa"
     },
     {
       "id": "TC-RV-031",
@@ -848,11 +938,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PINFO-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:07",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "71db2607a78460e4c67211ac79208a5a"
     },
     {
       "id": "TC-RV-032",
@@ -875,11 +968,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "FR-PINFO-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:08",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "1f57d0aa0234e588989c4136cbc9d1d4"
     },
     {
       "id": "TC-RV-033",
@@ -902,11 +998,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "FR-PINFO-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:09",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b88e849c370e81e05f024887e02d99d9"
     },
     {
       "id": "TC-RV-034",
@@ -930,11 +1029,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PINFO-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:10",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "7abfa0975c6617c634af0c6b3aeba90a"
     },
     {
       "id": "TC-RV-035",
@@ -957,11 +1059,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "FR-PINFO-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:11",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "00ca1cd5b210de7fef4f19d553aa6073"
     },
     {
       "id": "TC-RV-036",
@@ -984,11 +1089,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "FR-PINFO-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:12",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "afa4a89026a13e203a756c0c0f8634fd"
     },
     {
       "id": "TC-RV-037",
@@ -1012,11 +1120,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PINFO-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:13",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "7a71c4a29569ecec8a7f5a691f260122"
     },
     {
       "id": "TC-RV-038",
@@ -1039,11 +1150,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "FR-PINFO-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:14",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b4554746dab966817e76736a1d4bad6f"
     },
     {
       "id": "TC-RV-039",
@@ -1066,11 +1180,14 @@
         "列表条数不变"
       ],
       "trace": "FR-PINFO-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:15",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f37804916982f59cf258855ffe137cf9"
     },
     {
       "id": "TC-RV-040",
@@ -1093,11 +1210,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "FR-PINFO-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:16",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "de5eab10f1745011923d032915ee9350"
     },
     {
       "id": "TC-RV-041",
@@ -1121,11 +1241,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-PINFO-08",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:17",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d09d5782a4187598925d53191414f24c"
     },
     {
       "id": "TC-RV-042",
@@ -1148,11 +1271,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:18",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d51df33350f19e7a2487c22ac39e7627"
     },
     {
       "id": "TC-RV-043",
@@ -1175,11 +1301,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:19",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f53fdff14933aa002c0ee9b79cc6b631"
     },
     {
       "id": "TC-RV-044",
@@ -1202,11 +1331,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:20",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "33fdf4c995234d9dbcc098a10a15a5bf"
     },
     {
       "id": "TC-RV-045",
@@ -1229,11 +1361,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:21",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "10347053482acef27e5c77e5232c13f4"
     },
     {
       "id": "TC-RV-046",
@@ -1256,11 +1391,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:22",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c0fafb1296d29baa3d5c9bb89c306f32"
     },
     {
       "id": "TC-RV-047",
@@ -1283,11 +1421,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:23",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "9923226b6730bbe9900aff2c8ac347b5"
     },
     {
       "id": "TC-RV-048",
@@ -1309,11 +1450,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:24",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "8ced8d323fa01a15522eb0e66b2c5b73"
     },
     {
       "id": "TC-RV-049",
@@ -1335,11 +1479,14 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:25",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d895926864b3b566c7a08be95ad1008e"
     },
     {
       "id": "TC-RV-050",
@@ -1360,11 +1507,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:26",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "32b7550fc56fb6483aee179ef5c406a8"
     },
     {
       "id": "TC-RV-051",
@@ -1385,11 +1535,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:27",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "601581424634f262a0bea7cf96b07394"
     },
     {
       "id": "TC-RV-052",
@@ -1410,11 +1563,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:28",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ad9ca6a96605eccf25625f9ba72562bb"
     },
     {
       "id": "TC-RV-053",
@@ -1434,11 +1590,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:29",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c83a002330fbf45e0823ff3e7bca6af0"
     },
     {
       "id": "TC-RV-054",
@@ -1458,11 +1617,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:30",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "b9a2be0380f2dcbc62816dec517658f2"
     },
     {
       "id": "TC-RV-055",
@@ -1482,11 +1644,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:31",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "720b4db168f5da4900c462e1244b2f9e"
     },
     {
       "id": "TC-RV-056",
@@ -1506,11 +1671,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:32",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "50815b89cbb46aa051a520edd3b993fa"
     },
     {
       "id": "TC-RV-057",
@@ -1530,11 +1698,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:33",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "ba12559537da2385ae3d09d7a60a90c4"
     },
     {
       "id": "TC-RV-058",
@@ -1554,11 +1725,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PINFO-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:34",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "46cc36ddd6cfdd3396ad0156f4f15dd5"
     },
     {
       "id": "TC-RV-059",
@@ -1578,11 +1752,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PINFO-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:35",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "99d7f18c732180992f1aa088ae3433f7"
     },
     {
       "id": "TC-RV-060",
@@ -1602,11 +1779,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PINFO-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:36",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "8bb58184de7df57a968e4883a487c678"
     },
     {
       "id": "TC-RV-061",
@@ -1626,11 +1806,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PINFO-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:37",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "de9f831af454932623f61bcecaed973c"
     },
     {
       "id": "TC-RV-062",
@@ -1650,11 +1833,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PINFO-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:38",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c13b54da90a6c4c41a9c9fb442e769e8"
     },
     {
       "id": "TC-RV-063",
@@ -1674,11 +1860,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PINFO-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:39",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c01e101e5e92446113cb5b2f454910bc"
     },
     {
       "id": "TC-RV-064",
@@ -1698,11 +1887,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PINFO-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:40",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "14032a55d88da584b68165dd1f74f51f"
     },
     {
       "id": "TC-RV-065",
@@ -1722,11 +1914,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PINFO-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:41",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "5920faa7afd9086b7ca977e48f5ff479"
     },
     {
       "id": "TC-RV-066",
@@ -1746,11 +1941,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PINFO-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:42",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "86871a884ef362827c0ed26cd05fdf45"
     },
     {
       "id": "TC-RV-067",
@@ -1771,11 +1969,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:43",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "844c4f1a8b342b7bb518f0a0b401df5a"
     },
     {
       "id": "TC-RV-068",
@@ -1796,11 +1997,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:44",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "37ac2e04f494cad46e9d1654ac4b1ba6"
     },
     {
       "id": "TC-RV-069",
@@ -1821,11 +2025,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:45",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "6cdcdb08798c50e03c54f65123296e1f"
     },
     {
       "id": "TC-RV-070",
@@ -1846,11 +2053,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:46",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "d0f026ee9c9794a7a7f63365f52bbff5"
     },
     {
       "id": "TC-RV-071",
@@ -1871,11 +2081,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:47",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "fb9e3824277e01b1873f18f76e4316f5"
     },
     {
       "id": "TC-RV-072",
@@ -1896,11 +2109,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PINFO-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:48",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "7b5f19357d8219ce3f6ecf9cbcac036e"
     },
     {
       "id": "TC-RV-073",
@@ -1921,11 +2137,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PINFO-10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:49",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "16137a69c6e37e04d96b90d7a058c637"
     },
     {
       "id": "TC-RV-074",
@@ -1946,11 +2165,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PINFO-11",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:50",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "6714a6c5e41ee178798e7d580fee3b01"
     },
     {
       "id": "TC-RV-075",
@@ -1971,11 +2193,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PINFO-12",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:51",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "6ce9a63187694fe7c658b759cf3e2392"
     },
     {
       "id": "TC-RV-076",
@@ -1996,11 +2221,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PINFO-13",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:52",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "f0c9c0c01b4d35dfbd6ff536d4a500df"
     },
     {
       "id": "TC-RV-077",
@@ -2021,11 +2249,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PINFO-14",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:53",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "e105fb7b4886dcb91572a2e2b7f17ef4"
     },
     {
       "id": "TC-RV-078",
@@ -2046,11 +2277,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PINFO-15",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者管理页面加载报错「请求失败，请联系管理员！」，列表显示暂无数据（/basePatientInfo/page 返回 total=0、data=[]），无法选择数据继续操作",
+      "executor": "吴子安",
+      "executedAt": "2026-12-29 09:50:54",
+      "bugId": "",
+      "studentId": "249971134",
+      "deviceId": "831B-1CC7-0E7B-7E9D",
+      "signature": "c0eb7256243414a0cb381a105f387a59"
     }
   ],
   "qualityGate": [
