@@ -30,11 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:08",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "9011687cff2dfc6537cfca597715b43d",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-002",
@@ -57,11 +60,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:09",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "815a0921f25c3ff02a615e58243b083c",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-003",
@@ -84,11 +90,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:10",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "d8a46572206c70e604336d0c39385925",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-004",
@@ -112,11 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "模块后端接口未实现（见对应缺陷）：/v2/api-docs 156 个接口中无该模块路径，接口调用返回 HTTP 404，正常流程无法执行。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:04:55",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "cce2a58f53d98e9332dda6cf36ea65fb",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-005",
@@ -139,11 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:11",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "feee1a161f0f6ddfa604e92d7ef86dee",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-006",
@@ -166,11 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:12",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "575f706a21e0f4c16fcb0ef59c6f40e2",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-007",
@@ -193,11 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:13",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "7bff0ea581a6c367f89d9b49e8996229",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-008",
@@ -221,11 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "模块后端接口未实现（见对应缺陷）：/v2/api-docs 156 个接口中无该模块路径，接口调用返回 HTTP 404，正常流程无法执行。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:04:59",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "56b7d8bd633dc52daa307ab74575df79",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-009",
@@ -248,11 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:14",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "2eb2ff3b4e5a0d69768a1f67dd93fc00",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-010",
@@ -275,11 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:15",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "bc9e7fbba0f991a8dedafd9d740772fe",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-011",
@@ -302,11 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:16",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "cc307a3fd21ffaf153a4f2df652d12d1",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-012",
@@ -330,11 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "模块后端接口未实现（见对应缺陷）：/v2/api-docs 156 个接口中无该模块路径，接口调用返回 HTTP 404，正常流程无法执行。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:03",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "49914637b1fa0885a981c8c669932a2d",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-013",
@@ -357,11 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "全系统未提供批量/模板导入接口：/v2/api-docs 156 个接口中无 import/excel/batch 路径（仅 /file/imageUpload 图片上传），用例无法执行，判定未通过（缺陷 BUG-56）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:13:16",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "0b9d5788cb92c223e9e26008832b2d37",
+      "bugId": "56"
     },
     {
       "id": "TC-RV-014",
@@ -384,11 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "全系统未提供批量/模板导入接口：/v2/api-docs 156 个接口中无 import/excel/batch 路径（仅 /file/imageUpload 图片上传），用例无法执行，判定未通过（缺陷 BUG-56）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:13:17",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "e157614f3eadc7d6d839c9e6a967ee44",
+      "bugId": "56"
     },
     {
       "id": "TC-RV-015",
@@ -410,11 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "全系统未提供批量/模板导入接口：/v2/api-docs 156 个接口中无 import/excel/batch 路径（仅 /file/imageUpload 图片上传），用例无法执行，判定未通过（缺陷 BUG-56）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:13:18",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "934736de98e9df562e19573d07b670c8",
+      "bugId": "56"
     },
     {
       "id": "TC-RV-016",
@@ -438,11 +483,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "模块后端接口未实现（见对应缺陷）：/v2/api-docs 156 个接口中无该模块路径，接口调用返回 HTTP 404，正常流程无法执行。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:07",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "d7d6450d2a695a229f52fb388d3e3490",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-017",
@@ -465,11 +513,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:17",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "50cd76c20a908a401e9077b4c7ec57dc",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-018",
@@ -492,11 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:18",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "23b384e8915ce01091efd09dfdc7b8a3",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-019",
@@ -519,11 +573,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:19",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "07ab7b9a6b2647bb2c44d038e0f475fc",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-020",
@@ -546,11 +603,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:20",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "f3ed0297b98368ad36e1635792526c4c",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-021",
@@ -573,11 +633,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:21",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "02d265d8b34de4cd86b98d54790fc335",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-022",
@@ -600,11 +663,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:22",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "666ce17d1f77755597a59e0a2123189f",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-023",
@@ -627,11 +693,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:23",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "2636437a58c57626aafe7b4d64188587",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-024",
@@ -654,11 +723,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:24",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "e6b400dccbb34408ad25b272e62d5b15",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-025",
@@ -680,10 +752,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "未携带 token 调用受保护接口返回 success=False, code=LOGIN_ERROR, message=token为空（HTTP 200，约 2ms），未登录拦截生效。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:16",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "6ed9a169417747f6eac49469a24f7891",
       "bugId": ""
     },
     {
@@ -706,11 +781,14 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:25",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "9b4803e48dfb7204e591e5cc9823cd5c",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-027",
@@ -731,10 +809,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "单机环境不具备性能压测/兼容矩阵条件，本项未执行，跳过。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:18",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "885f92dc8053a1a327bc8b874c4ddf72",
       "bugId": ""
     },
     {
@@ -756,10 +837,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "单机环境不具备性能压测/兼容矩阵条件，本项未执行，跳过。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:19",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "00189b13897fcb1371a1af90aa1038b8",
       "bugId": ""
     },
     {
@@ -781,10 +865,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "单机环境不具备性能压测/兼容矩阵条件，本项未执行，跳过。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:20",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "8bc4857f2fcbf764b0162f413913a210",
       "bugId": ""
     },
     {
@@ -805,11 +892,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:26",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "bc02d6ca836d834a1b7db0f3ebcdea27",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-031",
@@ -829,11 +919,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:27",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "cc4ae49599c70137268b7d1c63600268",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-032",
@@ -853,11 +946,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:28",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "d9e5a749a07922c5e8d0003a4c4a7292",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-033",
@@ -877,11 +973,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:29",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "114960aba26f642a774801b7052bdb51",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-034",
@@ -901,11 +1000,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "全系统未提供批量/模板导入接口：/v2/api-docs 156 个接口中无 import/excel/batch 路径（仅 /file/imageUpload 图片上传），用例无法执行，判定未通过（缺陷 BUG-56）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:13:19",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "c1d5e88bfad4b589917890fbc8a59f36",
+      "bugId": "56"
     },
     {
       "id": "TC-RV-035",
@@ -925,11 +1027,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "BM-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:30",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "b80eaa966dadcaa6c2c6f9dcc7476cf5",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-036",
@@ -949,11 +1054,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "BM-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "模块后端接口未实现（见对应缺陷），验收项无法验证，判定未通过。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:27",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "7e8b7fe7ec46d25c922bc70f83ceafaa",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-037",
@@ -973,11 +1081,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "BM-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "模块后端接口未实现（见对应缺陷），验收项无法验证，判定未通过。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:28",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "96a68b42b36eaf1b79ae3c9caf177029",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-038",
@@ -997,11 +1108,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "BM-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "模块后端接口未实现（见对应缺陷），验收项无法验证，判定未通过。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:29",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "72ab2fa64e4efe9343e9795714d682a1",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-039",
@@ -1021,11 +1135,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "BM-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "模块后端接口未实现（见对应缺陷），验收项无法验证，判定未通过。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:30",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "139684056480824726b5dd11bf5af358",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-040",
@@ -1045,11 +1162,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "BM-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:31",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "91d086110cc6426e93a5855a46ed78c5",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-041",
@@ -1069,11 +1189,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "BM-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "模块后端接口未实现（见对应缺陷），验收项无法验证，判定未通过。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:32",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "8a4b72f5996753b95998ad69355e502f",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-042",
@@ -1093,11 +1216,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "BM-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:32",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "4e3ea4ea991a995336734a7d56801356",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-043",
@@ -1117,11 +1243,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "BM-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "模块后端接口未实现（见对应缺陷），验收项无法验证，判定未通过。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:34",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "d5b5e72634d388b65db38b70946021e4",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-044",
@@ -1141,11 +1270,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "BM-10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "模块后端接口未实现（见对应缺陷），验收项无法验证，判定未通过。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-30 09:05:35",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "5fee9a0e23a977ab1de723a8421ea655",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-045",
@@ -1166,11 +1298,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:33",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "ea67c1febb393b8340174386ee5f40c5",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-046",
@@ -1191,11 +1326,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:34",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "4d891e95620d875d8fa8160f21464217",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-047",
@@ -1216,11 +1354,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:35",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "d2f1be82c336714e0e2575d6e7b8280e",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-048",
@@ -1241,11 +1382,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "该模块后端未实现：/v2/api-docs 156 个接口中无该模块业务接口（控制器/数据表均缺失，见缺陷 BUG-53），本用例所需功能无法执行，判定未通过（按功能缺失计入未通过，不再跳过）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:21:36",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "113242baf9f4b5f57e2d62b971dad1df",
+      "bugId": "53"
     },
     {
       "id": "TC-RV-049",
@@ -1266,11 +1410,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "全系统未提供批量/模板导入接口：/v2/api-docs 156 个接口中无 import/excel/batch 路径（仅 /file/imageUpload 图片上传），用例无法执行，判定未通过（缺陷 BUG-56）。",
+      "executor": "杨俊杰",
+      "studentId": "249971236",
+      "executedAt": "2026-12-31 09:13:20",
+      "deviceId": "8407-F3C6-1F51-E993",
+      "signature": "17dc0dce113a1b21ad6bfdd80d880375",
+      "bugId": "56"
     }
   ],
   "qualityGate": [
